@@ -67,7 +67,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     setTimeout(() => {
       introGate.style.display = "none";
-      falarMascote("Bem-vindo ao mapa! Abra o Dev Profile ou o Editor de Projetos.");
       definirExpressaoMascote("happy");
     }, 720);
   }
@@ -185,12 +184,6 @@ document.addEventListener("DOMContentLoaded", () => {
       themeTransition.classList.add("active");
     }
 
-    if (novoTema === "light") {
-      falarMascote("Amanhecendo o mapa... tema claro ativado.");
-    } else {
-      falarMascote("Modo noturno ativado. Neon ligado.");
-    }
-
     definirExpressaoMascote("thinking");
 
     setTimeout(() => {
@@ -296,7 +289,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
   let timeoutMascote = null;
   let timeoutExpressao = null;
-  let mascoteLivreParaFalar = true;
 
   function definirExpressaoMascote(expressao, tempo = 2600) {
     if (!mascot) return;
@@ -329,16 +321,6 @@ document.addEventListener("DOMContentLoaded", () => {
     }, tempo);
   }
 
-  function falarMascoteComIntervalo(mensagem) {
-    if (mascoteLivreParaFalar === false) return;
-
-    mascoteLivreParaFalar = false;
-    falarMascote(mensagem, 3600);
-
-    setTimeout(() => {
-      mascoteLivreParaFalar = true;
-    }, 6000);
-  }
 
   function mensagemAleatoriaMascote() {
     const indice = Math.floor(Math.random() * mensagensMascote.length);
@@ -450,7 +432,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (velocidade > 2.2 && mascot) {
       mascot.classList.add("dizzy");
-      falarMascoteComIntervalo("Uau, scroll rápido! Fiquei meio zonzo aqui.");
 
       clearTimeout(timeoutZonzo);
 
@@ -486,18 +467,16 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (!typedHero) return;
 
-    if (typeof Typed === "undefined") {
-      typedHero.textContent = "Desenvolvedor em formação";
+    if (typeof Typed === "undefined" || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      typedHero.textContent = "Power Platform e automação de processos";
       return;
     }
 
     new Typed("#typedHero", {
       strings: [
-        "Desenvolvedor em formação",
-        "Estudante de Dados e Sistemas",
-        "Criador de projetos em Python",
-        "Explorando automação e Power BI",
-        "Construindo evolução no GitHub"
+        "Power Platform e automação de processos",
+        "Aplicativos para rotinas industriais",
+        "Estudante de ADS"
       ],
       typeSpeed: 42,
       backSpeed: 22,
@@ -707,7 +686,7 @@ document.addEventListener("DOMContentLoaded", () => {
       pain: "Dificuldade em acompanhar gastos, preços e variações entre compras.",
       solution:
         "Registrar compras, comparar preços e identificar aumentos, quedas e novos produtos.",
-      techs: ["Python", "JSON", "Automação"],
+      techs: ["Python", "Flask", "JSON"],
       repo: "https://github.com/Dinox75/Smart_market",
       demo: "",
       code: [
@@ -744,25 +723,40 @@ document.addEventListener("DOMContentLoaded", () => {
     },
 
     escala: {
-      file: "simulador_escala.py",
+      file: "escalou.project",
       icon: "📅",
-      title: "Simulador de Escala",
+      title: "Escalou",
       status: "Demo publicada",
-      description:
-        "Sistema em Python criado para calcular dias de trabalho e folga com base em escalas configuráveis, como 6x3.",
-      pain: "Dificuldade de prever folgas e dias trabalhados em escalas rotativas.",
-      solution:
-        "Calcular automaticamente o status de uma data e os próximos dias da escala.",
-      techs: ["Python", "CLI", "GitHub Pages"],
+      description: "Simulador de escalas de trabalho e folgas no navegador, com ciclos 5×2, 6×3 e 12×36.",
+      pain: "Prever trabalho e folga em ciclos que mudam ao longo do mês.",
+      solution: "Configurar a sequência e consultar as datas no calendário. A demo roda sem instalar Python.",
+      techs: ["Python", "FastAPI", "JavaScript", "PWA", "Pytest"],
       repo: "https://github.com/Dinox75/simulador-escala-trabalho",
-      demo: "https://dinox75.github.io/simulador-escala-trabalho/demo/",
+      demo: "https://dinox75.github.io/simulador-escala-trabalho/",
       code: [
-        '<span class="code-keyword">project</span> = <span class="code-string">"Simulador de Escala"</span>',
-        '<span class="code-keyword">status</span> = <span class="code-string">"Demo publicada"</span>',
-        '<span class="code-keyword">scale</span> = <span class="code-string">"6x3"</span>',
-        '<span class="code-keyword">function</span> calcular_status(data_inicio, data_consulta):',
-        '    <span class="code-keyword">return</span> <span class="code-string">"Trabalhando ou Folga"</span>',
-        '<span class="code-keyword">demo</span> = <span class="code-string">"GitHub Pages"</span>'
+        '<span class="code-keyword">projeto</span> = <span class="code-string">"Escalou"</span>',
+        '<span class="code-keyword">exemplos</span> = [<span class="code-string">"5×2", "6×3", "12×36"</span>]',
+        '<span class="code-keyword">entrega</span> = <span class="code-string">"Calendário web + API + CLI"</span>',
+        '<span class="code-keyword">dados_demo</span> = <span class="code-string">"Neste navegador"</span>'
+      ]
+    },
+
+    ritmo: {
+      file: "ritmo.project",
+      icon: "📚",
+      title: "Ritmo",
+      status: "Em desenvolvimento",
+      description: "Organizador local de sessões, notas e materiais de estudo. O tutor usa um modelo local quando instalado.",
+      pain: "Acompanhar o tempo de estudo e retomar os tópicos sem espalhar as anotações.",
+      solution: "Reunir sessões e materiais num aplicativo com armazenamento SQLite.",
+      techs: ["Python", "SQLite", "JavaScript", "IA local"],
+      repo: "https://github.com/Dinox75/Ritmo",
+      demo: "",
+      code: [
+        '<span class="code-keyword">projeto</span> = <span class="code-string">"Ritmo"</span>',
+        '<span class="code-keyword">organiza</span> = [<span class="code-string">"Sessões", "Notas", "Materiais"</span>]',
+        '<span class="code-keyword">dados</span> = <span class="code-string">"SQLite local"</span>',
+        '<span class="code-keyword">tutor</span> = <span class="code-string">"Modelo local opcional"</span>'
       ]
     },
 
@@ -856,7 +850,7 @@ document.addEventListener("DOMContentLoaded", () => {
       ? `
         <a href="${projeto.demo}" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-secondary">
           <i class="fa-solid fa-play"></i>
-          Demo
+          Testar demo
         </a>
       `
       : "";
@@ -870,7 +864,9 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!projeto) return;
 
     fileButtons.forEach((button) => {
-      button.classList.toggle("active", button.dataset.project === chave);
+      const ativo = button.dataset.project === chave;
+      button.classList.toggle("active", ativo);
+      button.setAttribute("aria-pressed", String(ativo));
     });
 
     if (projectTabName) projectTabName.textContent = projeto.file;
@@ -885,10 +881,9 @@ document.addEventListener("DOMContentLoaded", () => {
     if (projectTechList) projectTechList.innerHTML = renderizarTechs(projeto.techs);
     if (projectActions) projectActions.innerHTML = renderizarActions(projeto);
 
-    falarMascote(`Arquivo carregado: ${projeto.file}`);
     definirExpressaoMascote("happy");
 
-    if (typeof gsap !== "undefined" && projectEditor) {
+    if (typeof gsap !== "undefined" && projectEditor && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       gsap.fromTo(
         ".project-preview",
         { opacity: 0, y: 18, scale: 0.98 },
@@ -1348,42 +1343,16 @@ document.addEventListener("DOMContentLoaded", () => {
           botaoFeedback.style.cursor = "pointer";
         }
 
-        falarMascote("Feedback enviado para aprovação. Obrigado pela ajuda!");
         definirExpressaoMascote("happy");
       }, 1400);
     });
   }
 
 
-  // =========================
-  // FALAS POR SEÇÃO
-  // =========================
-
-  if ("IntersectionObserver" in window) {
-    const observerFalas = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-
-          const fala = entry.target.dataset.mascot;
-
-          if (fala) {
-            falarMascoteComIntervalo(fala);
-          }
-        });
-      },
-      { threshold: 0.55 }
-    );
-
-    sections.forEach((section) => {
-      observerFalas.observe(section);
-    });
-  }
-
 
   // =========================
   // INICIALIZAÇÃO FINAL
   // =========================
 
-  selecionarProjeto("smartMarket");
+  selecionarProjeto("escala");
 });
