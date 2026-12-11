@@ -1,474 +1,135 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:1E40AF,100:38BDF8&height=190&section=header&text=Vinicius%20Lima&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=34&desc=Python%20%7C%20Dados%20%7C%20Automa%C3%A7%C3%A3o%20%7C%20Back-End%20%7C%20Projetos%20Reais&descAlignY=58&descSize=18" />
+<p align="center">
+  <img width="100%" alt="Vinicius Lima: Power Apps e Power Automate na indústria"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:1E40AF,100:38BDF8&height=190&section=header&text=Vinicius%20Lima&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=34&desc=Power%20Apps%20%2B%20Power%20Automate%20%7C%20Ind%C3%BAstria&descAlignY=60&descSize=18">
+</p>
 
 <h1 align="center">Olá, eu sou Vinicius Lima 👋</h1>
 
+<p align="center"><strong>Power Apps · Power Automate · Soluções para a operação industrial</strong></p>
+
 <p align="center">
-  <strong>Estudante de Análise de Dados e Desenvolvimento de Sistemas</strong>
+  <img width="600" alt="Power Apps e Power Automate; soluções para rotinas industriais; projetos em Python e SQL"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Power+Apps+%2B+Power+Automate;Rotinas+industriais+na+pr%C3%A1tica;Projetos+em+Python+e+SQL">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=Desenvolvedor+em+evolu%C3%A7%C3%A3o;Foco+em+Python%2C+Dados+e+Automa%C3%A7%C3%A3o;Projetos+pr%C3%A1ticos+com+problemas+reais;Transformando+estudo+em+portf%C3%B3lio+profissional" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <a href="https://dinox75.github.io/Dinox75/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐%20Acessar%20Portfólio-38BDF8?style=for-the-badge&logo=githubpages&logoColor=white" />
-  </a>
-  <a href="mailto:vibylima75@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/vinicius-limajr/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/Dinox75" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Dinox75-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Dinox75&style=for-the-badge&color=38BDF8" alt="Visualizações do perfil" />
-  <img src="https://img.shields.io/badge/Status-Em%20evolu%C3%A7%C3%A3o-22C55E?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Foco-Python%20%7C%20Dados%20%7C%20Back--End-6366F1?style=for-the-badge" />
+  <a href="https://dinox75.github.io/Dinox75/"><img alt="Abrir portfólio interativo" src="https://img.shields.io/badge/Portf%C3%B3lio-Explorar-2563EB?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/vinicius-limajr/"><img alt="Conectar no LinkedIn" src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge"></a>
+  <a href="https://dinox75.github.io/Dinox75/assets/cv/curriculo-vinicius-lima.pdf"><img alt="Abrir currículo público em PDF" src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-7C3AED?style=for-the-badge"></a>
 </p>
 
 ---
 
-## 🚀 Sobre mim
+## 🏭 Soluções para a operação industrial
 
-Sou estudante de **Análise de Dados e Desenvolvimento de Sistemas**, atualmente no **3º semestre**, com previsão de formação em **2027**.
+Desenvolvo aplicativos e automações no dia a dia da produção. O foco é **reduzir retrabalho, facilitar a busca de registros e entregar informações que a equipe possa conferir**.
 
-Estou construindo minha trajetória na tecnologia com foco em **projetos práticos**, documentação profissional e evolução contínua no GitHub. Minha estratégia é transformar estudos em entregas visíveis: sistemas simples, úteis, organizados e com potencial de crescimento.
+![Power Apps Canvas](https://img.shields.io/badge/Power%20Apps-Apps%20Canvas-742774?style=for-the-badge) ![Power Automate](https://img.shields.io/badge/Power%20Automate-Fluxos%20e%20relat%C3%B3rios-0066FF?style=for-the-badge)
 
-Hoje meu foco está em:
+### 📦 Power Apps · Inventário e manutenção
 
-- 🐍 **Python** para lógica, automação e desenvolvimento de sistemas;
-- 📊 **Dados** com CSV, JSON, Excel, SQL e Power BI;
-- ⚙️ **Automação** com N8N e fluxos de processo;
-- 🧱 **Back-End** e estruturação de aplicações;
-- 📝 **Documentação** com README, Wiki e apresentação profissional;
-- 🌐 **Portfólio** com projetos reais publicados e organizados.
+- **Inventário:** desenvolvo formulários Canvas com validações e filtros. O histórico ajuda a conferir o que foi registrado sem depender de planilhas soltas.
+- **Manutenção:** organizo ocorrências por equipamento e turno para facilitar a busca pelo histórico e o acompanhamento do que está pendente.
 
----
+### 📬 Power Automate · Notificações e relatórios operacionais
 
-## 🎯 Direção profissional
+- **Notificações:** quando chega uma solicitação no Microsoft Lists, um fluxo avisa os revisores no Outlook. Testei o recebimento com um registro de teste.
+- **Relatórios por linha e turno:** preparo resumos em HTML e confiro os totais com os registros de origem. Se um envio falha, consulto o histórico de execução para localizar a etapa que deu erro.
 
-Busco oportunidades para iniciar e crescer na área de tecnologia, principalmente em posições como:
+> Estes são exemplos de uso interno, descritos sem dados da empresa. Escalou, Ritmo e Smart Market são projetos pessoais.
 
-| Área | Interesse |
-|---|---|
-| 🧑‍💻 Desenvolvimento | Estágio em Desenvolvimento / Back-End Júnior |
-| 📊 Dados | Estágio em Dados / Power BI / Análise de Dados |
-| ⚙️ Automação | Processos, relatórios, integrações e produtividade |
-| 🧠 Projetos | Soluções reais, documentação e evolução de produto |
+## 🕹️ Sobre mim
 
-> Meu objetivo é construir uma base sólida, mostrar evolução real e transformar aprendizado em projetos que possam ser avaliados por outras pessoas.
+Estudo **Análise e Desenvolvimento de Sistemas (ADS)** na **FASUL**, com conclusão prevista para **setembro de 2027**. Trabalho em produção industrial e desenvolvo aplicativos e automações para organizar inventários, ocorrências de manutenção e relatórios operacionais.
 
----
+Busco uma oportunidade **júnior em Power Platform ou automação de processos**, em Poços de Caldas ou remota. Nos meus projetos pessoais, pratico Python, SQL e desenvolvimento web.
 
-## 🧠 Stack e áreas de estudo
+## 🎮 Projetos em destaque
 
-<div align="center">
+### 📅 Escalou · Planejador de escalas
 
-### Linguagens e desenvolvimento
+![Demo publicada](https://img.shields.io/badge/Status-Demo%20publicada-15803D?style=flat-square) ![Python, FastAPI e PWA](https://img.shields.io/badge/Stack-Python%20%7C%20FastAPI%20%7C%20PWA-2563EB?style=flat-square)
 
-<img src="https://skillicons.dev/icons?i=python,js,html,css" />
+**Problema:** prever quando vou trabalhar ou folgar em escalas que mudam a cada semana.  
+**Solução:** configure ciclos 5×2, 6×3 ou 12×36 e consulte o calendário. Na demo, os dados ficam no navegador. O repositório também inclui API, terminal e testes automatizados.
 
-<br><br>
+[▶ Testar a demo](https://dinox75.github.io/simulador-escala-trabalho/) · [Código e documentação](https://github.com/Dinox75/simulador-escala-trabalho)
 
-<img src="https://img.shields.io/badge/Python-L%C3%B3gica%20%7C%20Projetos%20%7C%20Automa%C3%A7%C3%A3o-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Back--End-Estrutura%20e%20APIs-0F172A?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Documenta%C3%A7%C3%A3o-README%20%7C%20Wiki%20%7C%20Portf%C3%B3lio-38BDF8?style=for-the-badge&logo=markdown&logoColor=white" />
+### 📚 Ritmo · Organizador de estudos
 
-<br><br>
+![Projeto local](https://img.shields.io/badge/Status-Projeto%20local-7C3AED?style=flat-square) ![Python e SQLite](https://img.shields.io/badge/Stack-Python%20%7C%20SQLite-6D28D9?style=flat-square)
 
-### Dados, BI e automação
+**Problema:** acompanhar o tempo de estudo e retomar um assunto sem espalhar sessões, notas e materiais.  
+**Solução:** um app local que reúne esses registros em SQLite e oferece tutor offline quando um modelo é instalado.
 
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
+[Ver código e documentação](https://github.com/Dinox75/Ritmo)
 
-<br><br>
+### 🛒 Smart Market · Histórico de compras
 
-<img src="https://img.shields.io/badge/Power%20BI-Dashboards%20e%20An%C3%A1lises-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Dados-CSV%20%7C%20JSON%20%7C%20SQL-22C55E?style=for-the-badge&logo=databricks&logoColor=white" />
-<img src="https://img.shields.io/badge/N8N-Automa%C3%A7%C3%B5es%20e%20Integra%C3%A7%C3%B5es-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+![Projeto em evolução](https://img.shields.io/badge/Status-Em%20evolu%C3%A7%C3%A3o-B45309?style=flat-square) ![Python e Flask](https://img.shields.io/badge/Stack-Python%20%7C%20Flask-92400E?style=flat-square)
 
-</div>
+**Problema:** perceber quanto um produto encareceu de uma compra para outra.  
+**Solução:** registro de compras e painel em Flask para comparar preços e visualizar o histórico.
 
----
+[Ver código e documentação](https://github.com/Dinox75/Smart_market)
 
-## 🧭 Mapa da minha evolução
+<details>
+  <summary><strong>🧩 Mais projetos e experimentos</strong></summary>
 
-```mermaid
-flowchart TD
-    A[Base de Estudos] --> B[Fundamentos de Python]
-    B --> C[Lógica de Programação]
-    C --> D[Projetos de Terminal]
-    D --> E[Organização em Módulos]
-    E --> F[Persistência com JSON e CSV]
-    F --> G[Análise de Dados]
-    G --> H[Automação com N8N]
-    H --> I[Power BI e Dashboards]
-    I --> J[Back-End e APIs]
-    J --> K[Portfólio Profissional]
+- [WorkWatch](https://github.com/Dinox75/WorkWatch) · Monitoramento local de produtividade.
+- [Sistema de Média Escolar](https://github.com/Dinox75/Sistema_media_escolar) · Exercício de fundamentos com versão web.
+- [Simulador de Entrevista](https://github.com/Dinox75/Simulador-de-Entrevista) · Prática de entrevistas pelo terminal.
+- [Sistema Bancário DIO](https://github.com/Dinox75/Sistema-bancario-DIO) · Exercício de regras de negócio e validação em Python.
 
-    K --> L[GitHub]
-    K --> M[LinkedIn]
-    K --> N[GitHub Pages]
-```
+</details>
 
----
+## 🧰 Ferramentas e formação
 
-## 📚 Formação e estudos
+<p>
+  <img alt="Microsoft Lists" src="https://img.shields.io/badge/Microsoft%20Lists-7B2CBF?style=for-the-badge">
+  <img alt="SharePoint" src="https://img.shields.io/badge/SharePoint-007C7A?style=for-the-badge">
+  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge">
+</p>
 
-### 🎓 Formação acadêmica
+- **Na prática:** Power Apps Canvas, Power Fx, Power Automate, Microsoft Lists, SharePoint Online, Excel e Power BI.
+- **Projetos e estudos:** Python, SQL, FastAPI, Flask, Git/GitHub e n8n.
+- **Formação complementar:** Programador Júnior (FASUL), Python Fundamentals e Excel com Inteligência Artificial (Santander/DIO).
 
-- **Análise de Dados e Desenvolvimento de Sistemas**
-- Atualmente no **3º semestre**
-- Previsão de formação: **2027**
-
-### 📜 Certificações e estudos complementares
-
-- **Python Fundamentals**
-- **Bootcamp Santander 2025 - Back-End com Python | DIO**
-- **Bootcamp Santander 2025 - Automação com N8N | DIO**
-- **Certificação Intermediária - Programador Júnior | FASUL**
-- **Santander - Excel com Inteligência Artificial | DIO**
-- **Basic Excel Extension Course**
-- **Basic English Extension Course**
-- **Fundamentos de IA Generativa com Bedrock | DIO**
-- **Machine Learning, MySQL, Power BI e Python Backend**
-
----
-
-## 🌟 Projetos em destaque
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🛒 Smart Market</h3>
-      <p>
-        Sistema em Python para controle de compras de mercado, histórico de preços,
-        comparação entre compras e análise de gastos.
-      </p>
-      <p>
-        <strong>Dor resolvida:</strong> dificuldade em acompanhar gastos, preços e variações entre compras.
-      </p>
-      <p>
-        <strong>Como resolve:</strong> registra compras, salva histórico, compara preços e identifica mudanças de consumo.
-      </p>
-      <p>
-        <strong>Status:</strong> Em desenvolvimento
-      </p>
-      <p align="center">
-        <a href="https://github.com/Dinox75/Smart_market" target="_blank">
-          <img src="https://img.shields.io/badge/Ver%20Projeto-GitHub-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🖥️ WorkWatch</h3>
-      <p>
-        Ferramenta local para monitoramento de produtividade no computador,
-        registrando janelas ativas e atividades em arquivos CSV.
-      </p>
-      <p>
-        <strong>Dor resolvida:</strong> falta de visibilidade sobre como o tempo é usado no computador.
-      </p>
-      <p>
-        <strong>Como resolve:</strong> captura dados de uso, registra logs e prepara base para relatórios.
-      </p>
-      <p>
-        <strong>Status:</strong> Em desenvolvimento
-      </p>
-      <p align="center">
-        <a href="https://github.com/Dinox75/WorkWatch" target="_blank">
-          <img src="https://img.shields.io/badge/Ver%20Projeto-GitHub-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-  </tr>
-
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🎓 Sistema de Média Escolar</h3>
-      <p>
-        Projeto para cálculo de média escolar, criado para reforçar fundamentos
-        de lógica, entrada de dados, condições e publicação em página web.
-      </p>
-      <p>
-        <strong>Dor resolvida:</strong> transformar um exercício simples em projeto apresentável.
-      </p>
-      <p>
-        <strong>Como resolve:</strong> aplica lógica de média, exibe resultado e mostra evolução em uma versão web.
-      </p>
-      <p>
-        <strong>Status:</strong> Demo publicada
-      </p>
-      <p align="center">
-        <a href="https://github.com/Dinox75/Sistema_media_escolar" target="_blank">
-          <img src="https://img.shields.io/badge/Reposit%C3%B3rio-GitHub-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-        <a href="https://dinox75.github.io/Sistema_media_escolar/" target="_blank">
-          <img src="https://img.shields.io/badge/Demo%20Online-Acessar-22C55E?style=for-the-badge&logo=githubpages&logoColor=white" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">📅 Simulador de Escala de Trabalho</h3>
-      <p>
-        Sistema em Python para calcular dias de trabalho e folga com base em
-        escalas configuráveis, como 6x3.
-      </p>
-      <p>
-        <strong>Dor resolvida:</strong> dificuldade em prever folgas e dias trabalhados em escalas rotativas.
-      </p>
-      <p>
-        <strong>Como resolve:</strong> calcula automaticamente o status de uma data e os próximos dias da escala.
-      </p>
-      <p>
-        <strong>Status:</strong> Em desenvolvimento
-      </p>
-      <p align="center">
-        <a href="https://github.com/Dinox75/simulador-escala-trabalho" target="_blank">
-          <img src="https://img.shields.io/badge/Ver%20Projeto-GitHub-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🧩 Outros projetos
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🏦 Sistema Bancário DIO</h3>
-      <p>
-        Desafio prático em Python simulando operações bancárias como depósito,
-        saque, extrato e controle de regras.
-      </p>
-      <p>
-        <strong>Aprendizado:</strong> lógica, funções, validações e regras de negócio.
-      </p>
-      <p align="center">
-        <a href="https://github.com/Dinox75/Sistema-bancario-DIO" target="_blank">
-          <img src="https://img.shields.io/badge/Ver%20Projeto-GitHub-6366F1?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">💼 Simulador de Entrevista</h3>
-      <p>
-        Sistema em Python para simular uma entrevista de emprego, coletar respostas
-        e organizar uma avaliação final do candidato.
-      </p>
-      <p>
-        <strong>Aprendizado:</strong> fluxo lógico, validação de entrada, análise textual e organização de código.
-      </p>
-      <p align="center">
-        <a href="https://github.com/Dinox75/Simulador-de-Entrevista" target="_blank">
-          <img src="https://img.shields.io/badge/Ver%20Projeto-GitHub-6366F1?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-## 📊 Evolução atual
-
-<div align="center">
-
-| Área | Nível atual | Direção |
-|---|---|---|
-| 🐍 Python | █████████░░░ | Lógica, automação, projetos e back-end |
-| 📊 Dados | ████████░░░░ | CSV, JSON, Excel, SQL e análise |
-| 🟡 Power BI | ███████░░░░░ | Dashboards, relatórios e visualização |
-| ⚙️ N8N | ███████░░░░░ | Automações, integrações e fluxos |
-| 🧱 Back-End | ███████░░░░░ | APIs, modularização e estrutura |
-| 🗄️ SQL | ██████░░░░░░ | Consultas, modelagem e organização |
-| 📝 Documentação | █████████░░░ | README, Wiki, currículo e portfólio |
-| 🌐 Git/GitHub | ████████░░░░ | Versionamento, publicação e apresentação |
-
-</div>
-
----
-
-## 📌 Fluxo de evolução dos projetos
-
-```mermaid
-flowchart TD
-    I[Ideia ou problema real] --> P[Protótipo simples]
-    P --> C[Código funcional]
-    C --> O[Organização em pastas]
-    O --> D[Documentação no README]
-    D --> G[Publicação no GitHub]
-    G --> W[Wiki ou GitHub Pages]
-    W --> L[Post no LinkedIn]
-    L --> F[Feedbacks e melhorias]
-    F --> V[Nova versão do projeto]
-```
-
----
-
-## 🧪 Como penso meus projetos
+## 🗺️ Como evoluo um projeto
 
 ```mermaid
 flowchart LR
-    A[Dor observada] --> B[Problema definido]
-    B --> C[Solução simples]
-    C --> D[Primeira versão]
-    D --> E[Testes e correções]
-    E --> F[Documentação]
-    F --> G[Melhorias visuais]
-    G --> H[Publicação]
-    H --> I[Evolução contínua]
+    A["Entender a rotina"] --> B["Montar um protótipo"] --> C["Testar com exemplos"] --> D["Documentar e melhorar"]
+    classDef start fill:#1e3a8a,stroke:#60a5fa,color:#fff;
+    classDef build fill:#4c1d95,stroke:#c4b5fd,color:#fff;
+    classDef test fill:#155e75,stroke:#67e8f9,color:#fff;
+    classDef finish fill:#14532d,stroke:#86efac,color:#fff;
+    class A start;
+    class B build;
+    class C test;
+    class D finish;
 ```
 
----
-
-## 🧠 Minha forma de aprender
-
-Acredito em evolução prática e construção contínua.
-
-Minha rotina de estudos envolve:
-
-- estudar conceitos;
-- praticar com exercícios;
-- criar pequenos projetos;
-- documentar aprendizados;
-- melhorar versões anteriores;
-- subir projetos no GitHub;
-- transformar dificuldades em aprendizado real;
-- publicar minha evolução de forma profissional.
-
-Tenho focado principalmente em **Python**, **dados**, **automação**, **Power BI**, **SQL**, **documentação** e construção de projetos que demonstrem minha evolução profissional.
-
----
-
-## 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Dinox75&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&locale=pt-br" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dinox75&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Dinox75&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Dinox75&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&margin-h=8" />
-</p>
-
----
-
-## 🐍 Minha atividade no GitHub
-
-<p align="center">
-  <a href="https://github.com/Dinox75/Dinox75/actions/workflows/snake.yml">
-    <img src="https://github.com/Dinox75/Dinox75/actions/workflows/snake.yml/badge.svg" alt="Status da Snake Animation" />
-  </a>
-</p>
+## 🐍 Atividade no GitHub
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dinox75/Dinox75/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dinox75/Dinox75/output/github-contribution-grid-snake.svg">
-    <img alt="Snake animation das contribuições do GitHub" src="https://raw.githubusercontent.com/Dinox75/Dinox75/output/github-contribution-grid-snake.svg">
+    <img alt="Cobrinha animada no calendário de contribuições" src="https://raw.githubusercontent.com/Dinox75/Dinox75/output/github-contribution-grid-snake.svg">
   </picture>
 </p>
 
----
-
-## 🧊 Contribuições em 3D
-
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Gráfico 3D das contribuições no GitHub" />
+  <img width="100%" alt="Mapa 3D das contribuições no GitHub" src="./profile-3d-contrib/profile-night-rainbow.svg">
 </p>
 
----
-
-## 📡 Painel automático do perfil
-
-<p align="center">
-  <img src="./github-metrics.svg" width="100%" alt="GitHub Metrics de Vinicius Lima" />
-</p>
-
----
-
-## 🗺️ Roadmap
-
-```mermaid
-timeline
-    title Roadmap de evolução profissional
-
-    2025 : Fundamentos de programação
-         : Primeiros projetos
-         : GitHub e documentação
-
-    2026 : Python aplicado
-         : Projetos de portfólio
-         : Automação com N8N
-         : Power BI e dados
-         : Portfólio publicado
-
-    2027 : Consolidação acadêmica
-         : Projetos mais completos
-         : Back-End e APIs
-         : Entrada profissional na área
-```
-
----
-
-## 💼 O que você vai encontrar aqui
-
-No meu GitHub, você encontrará projetos voltados para:
-
-- prática de **Python**;
-- desenvolvimento **Back-End**;
-- estudos de **Dados**;
-- automações com **N8N**;
-- dashboards e análises com **Power BI**;
-- projetos de aprendizado com documentação;
-- evolução progressiva como desenvolvedor;
-- organização de portfólio para carreira.
-
-Meu objetivo não é apenas criar repositórios, mas construir uma trajetória clara, organizada e visível de crescimento técnico.
-
----
-
-## 🛠️ Próximos passos
-
-- Melhorar a documentação dos projetos existentes;
-- Criar versões mais completas dos projetos em Python;
-- Evoluir projetos de terminal para interfaces mais amigáveis;
-- Criar dashboards para análise de dados;
-- Aplicar automações reais com N8N;
-- Melhorar a organização dos repositórios;
-- Publicar projetos com README e Wiki mais profissionais;
-- Evoluir o portfólio pessoal publicado no GitHub Pages;
-- Criar demonstrações visuais dos projetos.
-
----
-
-## 📫 Contato
+<details>
+  <summary><strong>📊 Abrir painel de métricas</strong></summary>
+  <br>
+  <img width="100%" src="./github-metrics.svg" alt="Painel automático de métricas do GitHub">
+</details>
 
 <p align="center">
-  <a href="https://dinox75.github.io/Dinox75/" target="_blank">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-Acessar%20site-38BDF8?style=for-the-badge&logo=githubpages&logoColor=white" />
-  </a>
-  <a href="mailto:vibylima75@gmail.com">
-    <img src="https://img.shields.io/badge/Email-vibylima75%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/vinicius-limajr/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/Dinox75" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Dinox75-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E40AF,100:020617&height=115&section=footer">
 </p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E40AF,100:020617&height=120&section=footer" />
