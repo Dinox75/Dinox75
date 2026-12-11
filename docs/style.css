@@ -2426,3 +2426,39 @@ html.no-tilt .profile-avatar-frame:hover {
 /* Ajuste v18: novas linhas do terminal da intro */
 .intro-terminal span:nth-child(8) { animation-delay: 1.6s; }
 .intro-terminal span:nth-child(9) { animation-delay: 1.8s; }
+
+/* Profile and project controls */
+.practice { margin-top: clamp(32px, 6vw, 72px); }
+.practice .timeline { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.practice-note { margin-top: 16px; color: var(--text-secondary); font-size: .92rem; }
+.section-title .editor-hint {
+  margin: 10px 0 0;
+  max-width: 56ch;
+  color: var(--text-secondary);
+  font-size: 1rem;
+  font-family: inherit;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.file-item:focus-visible, .project-actions a:focus-visible {
+  outline: 2px solid var(--primary, #38bdf8);
+  outline-offset: 3px;
+}
+@media (max-width: 700px) {
+  .practice .timeline { grid-template-columns: minmax(0, 1fr); }
+  .file-item { min-height: 44px; }
+  .hero h2 { overflow-wrap: anywhere; }
+}
+.intro-card { max-height: calc(100dvh - 32px); overflow: auto; }
+@media (max-width: 450px) {
+  .intro-gate { padding: 16px; }
+  .intro-card { padding: 24px 18px; }
+  .intro-card h1 { font-size: clamp(1.55rem, 8vw, 2.1rem); }
+}
+.professional-links a { width: auto; padding: 0 15px; font-size: .88rem; font-weight: 750; }
+.mascot { left: auto; right: 20px; justify-items: end; }
+.mascot-bubble { border-radius: 18px 18px 4px 18px; }
+@media (max-width: 700px) {
+  .mascot { right: 10px; bottom: 10px; }
+  .mascot .robot { transform: scale(.65); transform-origin: bottom right; }
+}

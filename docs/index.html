@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfólio game interativo de Vinicius Lima: Python, dados, automação, Power BI, GitHub, projetos e contato profissional.">
+  <meta name="description" content="Vinicius Lima: Power Platform, automação de processos e projetos em Python. Conheça Escalou, Ritmo e Smart Market.">
   <meta name="theme-color" content="#020617">
 
-  <meta property="og:title" content="Vinicius Lima | Portfólio Game Interativo">
-  <meta property="og:description" content="Explore meus projetos em uma experiência estilo game com animações 3D, pixel art, editor de código e apresentação profissional.">
+  <meta property="og:title" content="Vinicius Lima | Power Platform e Automação">
+  <meta property="og:description" content="Aplicativos e automações para rotinas industriais, além de projetos pessoais com demonstrações e código no GitHub.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dinox75.github.io/Dinox75/">
 
-  <title>Vinicius Lima | Portfólio Game Interativo</title>
+  <title>Vinicius Lima | Power Platform e Automação</title>
 
   <!-- Fontes, ícones e bibliotecas externas -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,7 +26,11 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js" defer></script>
 
-  <link rel="stylesheet" href="style.css?v=18">
+  <link rel="stylesheet" href="style.css?v=19">
+  <noscript><style>
+    #introGate, #projectEditor { display: none; }
+    .reveal-up, .reveal-scale { opacity: 1 !important; transform: none !important; }
+  </style></noscript>
 </head>
 
 <body>
@@ -41,19 +45,13 @@
 
     <section class="intro-card" aria-label="Recepção inicial do portfólio">
       <span class="intro-badge"><i class="fa-solid fa-power-off"></i> Sistema iniciado</span>
-      <h1>Carregando o mapa profissional de <span>Vinicius Lima</span></h1>
-      <p>Uma experiência interativa com visual de game, livro de código, editor de projetos, animações 3D e apresentação profissional.</p>
+      <h1>Portfólio de <span>Vinicius Lima</span></h1>
+      <p>Comece pelo perfil ou vá direto aos projetos.</p>
 
       <div class="intro-terminal" aria-label="Terminal de carregamento">
-        <span>&gt; boot portfolio_game_v18</span>
-        <span>&gt; import three.js background_scene</span>
-        <span>&gt; import gsap scroll_animations</span>
-        <span>&gt; import vanilla_tilt card_3d</span>
-        <span>&gt; import typed.js hero_typing</span>
-        <span>&gt; loading dev_profile_book...</span>
-        <span>&gt; loading project_code_editor...</span>
-        <span>&gt; mascot: online</span>
-        <span>&gt; status: ready</span>
+        <span>&gt; carregar perfil</span>
+        <span>&gt; abrir projetos</span>
+        <span>&gt; pronto para explorar</span>
       </div>
 
       <div class="intro-actions">
@@ -139,25 +137,22 @@
   </header>
 
   <main>
-    <section id="inicio" class="hero" data-mascot="Essa é a entrada do mapa. Use os botões para começar a exploração.">
+    <section id="inicio" class="hero">
       <div class="hero-content reveal-up">
-        <p class="tag"><i class="fa-solid fa-gamepad"></i> Modo Portfólio • Python • Dados • Automação</p>
+        <p class="tag"><i class="fa-solid fa-gamepad"></i> Modo Portfólio • Poços de Caldas, MG</p>
         <h1>Olá, eu sou <span>Vinicius Lima</span></h1>
-        <h2><span id="typedHero">Desenvolvedor em formação</span></h2>
-        <p class="hero-description">Uma experiência visual em estilo game para apresentar minha evolução em tecnologia, projetos em Python, estudos em dados, automação, Power BI, GitHub e desenvolvimento de sistemas.</p>
+        <h2><span id="typedHero">Power Platform e automação de processos</span></h2>
+        <p class="hero-description">Estudo ADS na FASUL e trabalho em produção industrial. Desenvolvo aplicativos e automações para inventário, manutenção e relatórios operacionais.</p>
 
         <div class="hero-buttons">
-          <a href="#sobre" class="btn btn-primary"><i class="fa-solid fa-book-open"></i> Abrir Dev Profile</a>
-          <a href="#projetos" class="btn btn-secondary"><i class="fa-solid fa-code"></i> Abrir Editor de Projetos</a>
-          <a href="#feedbacks" class="btn btn-outline"><i class="fa-solid fa-message"></i> Deixar Feedback</a>
+          <a href="#projetos" class="btn btn-primary"><i class="fa-solid fa-code"></i> Ver projetos</a>
+          <a href="assets/cv/curriculo-vinicius-lima.pdf" class="btn btn-secondary"><i class="fa-solid fa-file-lines"></i> Ver currículo</a>
+          <a href="#sobre" class="btn btn-outline"><i class="fa-solid fa-book-open"></i> Sobre mim</a>
         </div>
 
-        <div class="social-icons">
-          <a href="https://github.com/Dinox75" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-          <a href="https://www.linkedin.com/in/vinicius-limajr/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="https://www.tiktok.com/@dinox_xv" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
-          <a href="https://www.twitch.tv/dinox_xv" target="_blank" rel="noopener noreferrer" aria-label="Twitch"><i class="fa-brands fa-twitch"></i></a>
-          <a href="https://www.instagram.com/vinicius.lima75?igsh=emc4eDl2c3cxa2Vp" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <div class="social-icons professional-links">
+          <a href="https://github.com/Dinox75" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/vinicius-limajr/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
       </div>
 
@@ -165,9 +160,9 @@
         <div class="profile-card card-tilt">
           <div class="profile-image"><img src="assets/img/perfil-vinicius.jpg" alt="Foto de Vinicius Lima"></div>
           <div class="player-card">
-            <span class="player-level">LVL 03</span>
+            <span class="player-level">ADS · FASUL</span>
             <h3>Vinicius Lima</h3>
-            <p>Análise de Dados e Desenvolvimento de Sistemas</p>
+            <p>Análise e Desenvolvimento de Sistemas</p>
           </div>
         </div>
 
@@ -177,7 +172,7 @@
       </div>
     </section>
 
-    <section id="sobre" class="section about-section" data-mascot="Esse é o arquivo do jogador. Aqui está a origem da jornada do Vinicius.">
+    <section id="sobre" class="section about-section">
       <div class="section-title reveal-up">
         <p>Arquivo do jogador</p>
         <h2>Dev Profile Book</h2>
@@ -203,12 +198,12 @@
             <div class="profile-page-info">
               <span class="profile-status"><i class="fa-solid fa-circle"></i> Online para evolução</span>
               <h3>Vinicius Lima</h3>
-              <p>Developer in Formation</p>
+              <p>Power Platform e automação</p>
 
               <div class="profile-mini-stats">
-                <div><strong>LVL</strong><span>03</span></div>
-                <div><strong>FOCO</strong><span>Python</span></div>
-                <div><strong>BASE</strong><span>Dados</span></div>
+                <div><strong>CURSO</strong><span>ADS</span></div>
+                <div><strong>FOCO</strong><span>Power Apps</span></div>
+                <div><strong>PREVISÃO</strong><span>09/2027</span></div>
               </div>
             </div>
 
@@ -220,7 +215,7 @@
               <a href="https://www.instagram.com/vinicius.lima75?igsh=emc4eDl2c3cxa2Vp" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
             </div>
 
-            <p class="profile-page-text">Estudante de Análise de Dados e Desenvolvimento de Sistemas, construindo uma trajetória prática com projetos, documentação, GitHub, Python, dados, automação e evolução contínua.</p>
+            <p class="profile-page-text">Estudo Análise e Desenvolvimento de Sistemas na FASUL, com conclusão prevista para setembro de 2027. Nos projetos pessoais, pratico Python, SQL e desenvolvimento web.</p>
 
             <div class="profile-actions">
               <a href="assets/cv/curriculo-vinicius-lima.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fa-solid fa-download"></i> Download CV</a>
@@ -239,14 +234,14 @@
             <ol class="code-lines" aria-label="Código visual sobre Vinicius Lima">
               <li><span class="code-keyword">const</span> developer <span class="code-operator">=</span> <span class="code-bracket">{</span></li>
               <li>  name: <span class="code-string">"Vinicius Lima"</span>,</li>
-              <li>  role: <span class="code-string">"Developer in Formation"</span>,</li>
-              <li>  course: <span class="code-string">"Análise de Dados e Desenvolvimento de Sistemas"</span>,</li>
-              <li>  semester: <span class="code-number">3</span>,</li>
-              <li>  graduation: <span class="code-string">"10/09/2027"</span>,</li>
-              <li>  focus: <span class="code-bracket">[</span><span class="code-string">"Python"</span>, <span class="code-string">"Dados"</span>, <span class="code-string">"Automação"</span><span class="code-bracket">]</span>,</li>
-              <li>  tools: <span class="code-bracket">[</span><span class="code-string">"Power BI"</span>, <span class="code-string">"GitHub"</span>, <span class="code-string">"Excel"</span><span class="code-bracket">]</span>,</li>
+              <li>  role: <span class="code-string">"Power Platform e automação"</span>,</li>
+              <li>  course: <span class="code-string">"Análise e Desenvolvimento de Sistemas"</span>,</li>
+              <li>  college: <span class="code-string">"FASUL"</span>,</li>
+              <li>  graduation: <span class="code-string">"09/2027 (previsto)"</span>,</li>
+              <li>  focus: <span class="code-bracket">[</span><span class="code-string">"Power Apps"</span>, <span class="code-string">"Power Automate"</span><span class="code-bracket">]</span>,</li>
+              <li>  tools: <span class="code-bracket">[</span><span class="code-string">"Microsoft Lists"</span>, <span class="code-string">"SharePoint"</span><span class="code-bracket">]</span>,</li>
               <li>  mindset: <span class="code-string">"Aprender criando projetos reais"</span>,</li>
-              <li>  objective: <span class="code-string">"Entrar e crescer na área de tecnologia"</span>,</li>
+              <li>  objective: <span class="code-string">"Atuar em Power Platform ou automação"</span>,</li>
               <li>  portfolio: <span class="code-string">"Projetos práticos + documentação + evolução"</span></li>
               <li><span class="code-bracket">}</span>;</li>
               <li></li>
@@ -257,24 +252,28 @@
           </div>
 
           <div class="book-tags">
-            <span>Python</span><span>Dados</span><span>Automação</span><span>Power BI</span>
+            <span>Power Apps</span><span>Power Automate</span><span>SharePoint</span><span>Power BI</span>
             <span>Back-End</span><span>GitHub</span><span>Documentação</span><span>Projetos Reais</span>
           </div>
         </article>
       </div>
 
-      <div class="timeline reveal-up">
-        <article class="timeline-card card-tilt"><span>01</span><h3>Estudo</h3><p>Aprendo fundamentos, pratico lógica e reforço conceitos importantes.</p></article>
-        <article class="timeline-card card-tilt"><span>02</span><h3>Projeto</h3><p>Transformo o conteúdo estudado em pequenos sistemas e soluções práticas.</p></article>
-        <article class="timeline-card card-tilt"><span>03</span><h3>Documentação</h3><p>Organizo README, Wiki, prints, explicações e versões para apresentar melhor.</p></article>
-        <article class="timeline-card card-tilt"><span>04</span><h3>Evolução</h3><p>Melhoro o projeto, publico no GitHub e compartilho minha evolução no LinkedIn.</p></article>
+      <div class="practice reveal-up" aria-labelledby="practice-title">
+        <div class="section-title"><p>Experiência aplicada</p><h2 id="practice-title">Na prática</h2></div>
+        <div class="timeline">
+          <article class="timeline-card card-tilt"><span>01</span><h3>Inventário</h3><p>Crio formulários no Power Apps com validações e histórico para reduzir erros de registro.</p></article>
+          <article class="timeline-card card-tilt"><span>02</span><h3>Manutenção</h3><p>Organizo ocorrências em formulários com filtros para localizar registros e acompanhar pendências.</p></article>
+          <article class="timeline-card card-tilt"><span>03</span><h3>Relatórios e avisos</h3><p>Automatizo envios com Power Automate e Microsoft Lists. Testo o recebimento e confiro totais.</p></article>
+        </div>
+        <p class="practice-note">Exemplos sem dados internos. Os projetos públicos abaixo são pessoais.</p>
       </div>
     </section>
 
-    <section id="projetos" class="section projects-section" data-mascot="Editor de projetos carregado. Clique nos arquivos da lateral para trocar o projeto.">
+    <section id="projetos" class="section projects-section">
       <div class="section-title reveal-up">
         <p>Editor de projetos</p>
-        <h2>projects/</h2>
+        <h2>Projetos em destaque</h2>
+        <p class="editor-hint">Selecione um projeto para ver o que ele faz, as tecnologias e onde testar.</p>
       </div>
 
       <div class="project-editor reveal-scale" id="projectEditor">
@@ -282,17 +281,18 @@
           <div class="explorer-title"><i class="fa-solid fa-folder-tree"></i> Explorer</div>
           <div class="folder-name"><i class="fa-solid fa-folder-open"></i> portfolio-projects</div>
 
-          <button class="file-item active" type="button" data-project="smartMarket"><i class="fa-brands fa-python"></i> smart_market.py</button>
-          <button class="file-item" type="button" data-project="workWatch"><i class="fa-brands fa-python"></i> workwatch.py</button>
-          <button class="file-item" type="button" data-project="escala"><i class="fa-brands fa-python"></i> simulador_escala.py</button>
-          <button class="file-item" type="button" data-project="media"><i class="fa-brands fa-html5"></i> media_escolar.html</button>
-          <button class="file-item" type="button" data-project="bancario"><i class="fa-brands fa-python"></i> sistema_bancario.py</button>
-          <button class="file-item" type="button" data-project="entrevista"><i class="fa-brands fa-python"></i> entrevista_bot.py</button>
+          <button class="file-item active" type="button" data-project="escala" aria-pressed="true" aria-controls="projectPreview"><i class="fa-solid fa-calendar" aria-hidden="true"></i> Escalou</button>
+          <button class="file-item" type="button" data-project="ritmo" aria-pressed="false" aria-controls="projectPreview"><i class="fa-solid fa-book" aria-hidden="true"></i> Ritmo</button>
+          <button class="file-item" type="button" data-project="smartMarket" aria-pressed="false" aria-controls="projectPreview"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Smart Market</button>
+          <button class="file-item" type="button" data-project="workWatch" aria-pressed="false" aria-controls="projectPreview"><i class="fa-solid fa-display" aria-hidden="true"></i> WorkWatch</button>
+          <button class="file-item" type="button" data-project="media" aria-pressed="false" aria-controls="projectPreview"><i class="fa-brands fa-html5" aria-hidden="true"></i> Média Escolar</button>
+          <button class="file-item" type="button" data-project="bancario" aria-pressed="false" aria-controls="projectPreview"><i class="fa-brands fa-python" aria-hidden="true"></i> Sistema Bancário</button>
+          <button class="file-item" type="button" data-project="entrevista" aria-pressed="false" aria-controls="projectPreview"><i class="fa-brands fa-python" aria-hidden="true"></i> Simulador de Entrevista</button>
         </aside>
 
         <div class="editor-main">
           <div class="editor-tabs">
-            <button class="editor-tab active" type="button" id="projectTabName">smart_market.py</button>
+            <button class="editor-tab active" type="button" id="projectTabName">escalou.project</button>
             <span class="editor-status"><i class="fa-solid fa-circle"></i> Preview ativo</span>
           </div>
 
@@ -301,52 +301,53 @@
               <div class="code-window project-code-window">
                 <div class="code-topbar">
                   <div class="code-dots"><span class="window-dot dot-red"></span><span class="window-dot dot-yellow"></span><span class="window-dot dot-green"></span></div>
-                  <span class="code-file-name" id="projectFileName">smart_market.py</span>
+                  <span class="code-file-name" id="projectFileName">escalou.project</span>
                 </div>
                 <ol class="code-lines project-code-lines" id="projectCodeLines"></ol>
               </div>
             </div>
 
-            <article class="project-preview card-tilt">
-              <span class="project-badge" id="projectStatus">Em desenvolvimento</span>
-              <div class="project-preview-icon" id="projectIcon">🛒</div>
-              <h3 id="projectTitle">Smart Market</h3>
-              <p id="projectDescription">Sistema em Python para controle de compras de mercado, histórico de preços, comparação entre compras e análise de gastos.</p>
+            <article class="project-preview card-tilt" id="projectPreview" aria-labelledby="projectTitle">
+              <span class="project-badge" id="projectStatus">Demo publicada</span>
+              <div class="project-preview-icon" id="projectIcon">📅</div>
+              <h3 id="projectTitle" aria-live="polite">Escalou</h3>
+              <p id="projectDescription">Simulador de escalas de trabalho e folgas no navegador, com ciclos 5×2, 6×3 e 12×36.</p>
 
               <div class="project-meta">
-                <div><strong>Dor</strong><span id="projectPain">Dificuldade em acompanhar gastos e variações de preço.</span></div>
-                <div><strong>Solução</strong><span id="projectSolution">Registrar compras, comparar preços e identificar mudanças.</span></div>
+                <div><strong>Dor</strong><span id="projectPain">Prever trabalho e folga em ciclos que mudam ao longo do mês.</span></div>
+                <div><strong>Solução</strong><span id="projectSolution">Configurar a sequência e consultar as datas no calendário.</span></div>
               </div>
 
               <div class="tech-list" id="projectTechList"></div>
-              <div class="project-actions" id="projectActions"></div>
+              <div class="project-actions" id="projectActions"><a href="https://github.com/Dinox75/simulador-escala-trabalho" class="btn-card">Repositório</a><a href="https://dinox75.github.io/simulador-escala-trabalho/" class="btn-card btn-card-secondary">Testar demo</a></div>
             </article>
           </div>
         </div>
       </div>
 
-      <div class="project-grid-fallback reveal-up">
-        <article class="mini-project-card card-tilt"><span>🛒</span><h3>Smart Market</h3><p>Controle e comparação de compras de mercado.</p></article>
-        <article class="mini-project-card card-tilt"><span>📊</span><h3>WorkWatch</h3><p>Monitoramento local de produtividade.</p></article>
-        <article class="mini-project-card card-tilt"><span>📅</span><h3>Simulador de Escala</h3><p>Cálculo de trabalho e folga em escalas.</p></article>
-        <article class="mini-project-card card-tilt"><span>🎓</span><h3>Média Escolar</h3><p>Projeto simples para reforçar fundamentos.</p></article>
-      </div>
+      <noscript>
+        <div class="project-grid-fallback">
+          <article class="mini-project-card"><h3><a href="https://dinox75.github.io/simulador-escala-trabalho/">Escalou</a></h3><p>Consulte trabalho e folgas no calendário.</p></article>
+          <article class="mini-project-card"><h3><a href="https://github.com/Dinox75/Ritmo">Ritmo</a></h3><p>Organize estudos com um tutor local.</p></article>
+          <article class="mini-project-card"><h3><a href="https://github.com/Dinox75/Smart_market">Smart Market</a></h3><p>Acompanhe compras e compare preços.</p></article>
+        </div>
+      </noscript>
     </section>
 
-    <section id="skills" class="section skills-section" data-mascot="Esta é a árvore de habilidades. Ela mostra os caminhos que estou evoluindo.">
-      <div class="section-title reveal-up"><p>Skill tree</p><h2>Minha árvore de evolução</h2></div>
+    <section id="skills" class="section skills-section">
+      <div class="section-title reveal-up"><p>Skill tree</p><h2>Ferramentas e estudos</h2></div>
 
       <div class="skills-tree reveal-scale">
-        <article class="skill-node card-tilt"><i class="fa-brands fa-python"></i><h3>Python</h3><p>Lógica, automação, JSON, CSV, funções e sistemas CLI.</p></article>
-        <article class="skill-node card-tilt"><i class="fa-solid fa-chart-simple"></i><h3>Dados</h3><p>Power BI, Excel, relatórios e leitura de informações.</p></article>
-        <article class="skill-node card-tilt"><i class="fa-solid fa-robot"></i><h3>Automação</h3><p>Processos práticos, n8n e redução de tarefas repetitivas.</p></article>
+        <article class="skill-node card-tilt"><i class="fa-brands fa-python"></i><h3>Python e SQL</h3><p>Estudos e projetos próprios de lógica, consultas, APIs e persistência.</p></article>
+        <article class="skill-node card-tilt"><i class="fa-solid fa-chart-simple"></i><h3>Dados operacionais</h3><p>Excel e Power BI para organizar registros e acompanhar relatórios.</p></article>
+        <article class="skill-node card-tilt"><i class="fa-solid fa-robot"></i><h3>Power Platform</h3><p>Canvas, Power Fx, Power Automate, Microsoft Lists e SharePoint Online.</p></article>
         <article class="skill-node card-tilt"><i class="fa-solid fa-server"></i><h3>Back-End</h3><p>Regras de negócio, organização de código e estrutura de sistemas.</p></article>
         <article class="skill-node card-tilt"><i class="fa-brands fa-github"></i><h3>GitHub</h3><p>README, Wiki, versionamento, branches e portfólio público.</p></article>
         <article class="skill-node card-tilt"><i class="fa-solid fa-book-open"></i><h3>Aprendizado</h3><p>Estudo contínuo com foco em projetos reais e evolução visível.</p></article>
       </div>
     </section>
 
-    <section id="midia" class="section media-section" data-mascot="Essa área mostra seu lado criativo, gamer e de presença digital.">
+    <section id="midia" class="section media-section">
       <div class="section-title reveal-up"><p>Além do código</p><h2>Games, eventos e criação de conteúdo</h2></div>
 
       <div class="media-grid reveal-scale">
@@ -370,7 +371,7 @@
       </div>
     </section>
 
-    <section id="feedbacks" class="section feedback-section" data-mascot="Aqui ficam os feedbacks. Eles ajudam a melhorar o projeto.">
+    <section id="feedbacks" class="section feedback-section">
       <div class="section-title reveal-up"><p>Feedbacks e sugestões</p><h2>Terminal de comentários</h2></div>
 
       <div class="feedback-terminal reveal-scale">
@@ -411,7 +412,7 @@
       </div>
     </section>
 
-    <section id="contato" class="section contact-section" data-mascot="Portal de contato aberto. Aqui estão os caminhos para falar comigo.">
+    <section id="contato" class="section contact-section">
       <div class="section-title reveal-up"><p>Vamos conversar?</p><h2>Portal de contato</h2></div>
 
       <div class="contact-grid glass-panel reveal-scale">
@@ -420,12 +421,10 @@
           <h3>Entre em contato para trocar ideias, enviar feedbacks ou falar sobre oportunidades</h3>
           <p>Estou construindo minha trajetória em tecnologia com foco em projetos práticos, documentação, evolução constante e presença profissional no GitHub e LinkedIn.</p>
           <p>Fique à vontade para me chamar para conversar sobre tecnologia, projetos, estudos, colaboração, networking ou sugestões para melhorar meu portfólio.</p>
-          <div class="contact-highlight"><i class="fa-solid fa-circle-check"></i><span>Disponível para networking, feedbacks e oportunidades de entrada na área.</span></div>
+          <div class="contact-highlight"><i class="fa-solid fa-circle-check"></i><span>Busco oportunidades júnior em Power Platform ou automação, em Poços de Caldas ou remotas.</span></div>
         </div>
 
         <div class="contact-cards">
-          <a href="mailto:vibylima75@gmail.com" class="contact-card card-tilt"><i class="fa-solid fa-envelope"></i><div><h3>E-mail</h3><p>Enviar mensagem profissional</p></div></a>
-          <a href="https://wa.me/5535991189012" target="_blank" rel="noopener noreferrer" class="contact-card card-tilt"><i class="fa-brands fa-whatsapp"></i><div><h3>WhatsApp</h3><p>Falar diretamente comigo</p></div></a>
           <a href="https://www.linkedin.com/in/vinicius-limajr/" target="_blank" rel="noopener noreferrer" class="contact-card card-tilt"><i class="fa-brands fa-linkedin-in"></i><div><h3>LinkedIn</h3><p>Conectar profissionalmente</p></div></a>
           <a href="https://github.com/Dinox75" target="_blank" rel="noopener noreferrer" class="contact-card card-tilt"><i class="fa-brands fa-github"></i><div><h3>GitHub</h3><p>Ver meus repositórios</p></div></a>
           <a href="assets/cv/curriculo-vinicius-lima.pdf" target="_blank" rel="noopener noreferrer" class="contact-card card-tilt"><i class="fa-solid fa-file-lines"></i><div><h3>Currículo</h3><p>Visualizar currículo em PDF</p></div></a>
@@ -438,6 +437,6 @@
     <p>Desenvolvido por <strong>Vinicius Lima</strong> • Portfólio publicado com GitHub Pages</p>
   </footer>
 
-  <script src="script.js?v=18" defer></script>
+  <script src="script.js?v=19" defer></script>
 </body>
 </html>
