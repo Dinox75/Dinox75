@@ -1,11 +1,11 @@
 <p align="center">
-  <img width="100%" alt="Vinicius Lima: Power Platform e automação de processos"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:1E40AF,100:38BDF8&height=190&section=header&text=Vinicius%20Lima&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=34&desc=Power%20Platform%20%7C%20Automa%C3%A7%C3%A3o%20de%20processos&descAlignY=60&descSize=18">
+  <img width="100%" alt="Vinicius Lima: Power Apps e Power Automate na indústria"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:1E40AF,100:38BDF8&height=190&section=header&text=Vinicius%20Lima&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=34&desc=Power%20Apps%20%2B%20Power%20Automate%20%7C%20Ind%C3%BAstria&descAlignY=60&descSize=18">
 </p>
 
 <h1 align="center">Olá, eu sou Vinicius Lima 👋</h1>
 
-<p align="center"><strong>Power Platform · Automação de processos · Poços de Caldas, MG</strong></p>
+<p align="center"><strong>Power Apps · Power Automate · Soluções para a operação industrial</strong></p>
 
 <p align="center">
   <img width="600" alt="Power Apps e Power Automate; soluções para rotinas industriais; projetos em Python e SQL"
@@ -20,21 +20,29 @@
 
 ---
 
+## 🏭 Soluções para a operação industrial
+
+Desenvolvo aplicativos e automações no dia a dia da produção. O foco é **reduzir retrabalho, facilitar a busca de registros e entregar informações que a equipe possa conferir**.
+
+![Power Apps Canvas](https://img.shields.io/badge/Power%20Apps-Apps%20Canvas-742774?style=for-the-badge) ![Power Automate](https://img.shields.io/badge/Power%20Automate-Fluxos%20e%20relat%C3%B3rios-0066FF?style=for-the-badge)
+
+### 📦 Power Apps · Inventário e manutenção
+
+- **Inventário:** desenvolvo formulários Canvas com validações e filtros. O histórico ajuda a conferir o que foi registrado sem depender de planilhas soltas.
+- **Manutenção:** organizo ocorrências por equipamento e turno para facilitar a busca pelo histórico e o acompanhamento do que está pendente.
+
+### 📬 Power Automate · Notificações e relatórios operacionais
+
+- **Notificações:** quando chega uma solicitação no Microsoft Lists, um fluxo avisa os revisores no Outlook. Testei o recebimento com um registro de teste.
+- **Relatórios por linha e turno:** preparo resumos em HTML e confiro os totais com os registros de origem. Se um envio falha, consulto o histórico de execução para localizar a etapa que deu erro.
+
+> Estes são exemplos de uso interno, descritos sem dados da empresa. Escalou, Ritmo e Smart Market são projetos pessoais.
+
 ## 🕹️ Sobre mim
 
 Estudo **Análise e Desenvolvimento de Sistemas (ADS)** na **FASUL**, com conclusão prevista para **setembro de 2027**. Trabalho em produção industrial e desenvolvo aplicativos e automações para organizar inventários, ocorrências de manutenção e relatórios operacionais.
 
 Busco uma oportunidade **júnior em Power Platform ou automação de processos**, em Poços de Caldas ou remota. Nos meus projetos pessoais, pratico Python, SQL e desenvolvimento web.
-
-## ⚙️ Na prática
-
-| Necessidade | O que desenvolvo |
-| :--- | :--- |
-| 📦 Inventário | Formulários Canvas com validações, filtros e histórico para consultar registros. |
-| 🛠️ Manutenção | Registro de ocorrências e filtros para localizar histórico e acompanhar pendências. |
-| 📬 Avisos e relatórios | Fluxos no Power Automate com Microsoft Lists e Outlook. Testo os envios, confiro totais por linha e turno e acompanho as execuções. |
-
-> Os exemplos acima não expõem dados internos. Os projetos públicos abaixo são pessoais.
 
 ## 🎮 Projetos em destaque
 
@@ -78,8 +86,6 @@ Busco uma oportunidade **júnior em Power Platform ou automação de processos**
 ## 🧰 Ferramentas e formação
 
 <p>
-  <img alt="Power Apps" src="https://img.shields.io/badge/Power%20Apps-742774?style=for-the-badge">
-  <img alt="Power Automate" src="https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge">
   <img alt="Microsoft Lists" src="https://img.shields.io/badge/Microsoft%20Lists-7B2CBF?style=for-the-badge">
   <img alt="SharePoint" src="https://img.shields.io/badge/SharePoint-007C7A?style=for-the-badge">
   <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge">
